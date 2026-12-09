@@ -178,10 +178,18 @@
         gap: 48px;
       }
 
+      .shelf .slot:nth-child(2) {
+        order: -1;
+      }
+
       @media (min-width: 560px) {
         .shelf {
           grid-template-columns: 1fr 1fr;
           gap: 32px;
+        }
+
+        .shelf .slot:nth-child(2) {
+          order: 0;
         }
       }
 
@@ -529,6 +537,7 @@
       .links {
         font-size: var(--ps-3);
         letter-spacing: 1px;
+        line-height: 2;
       }
 
       .made {
