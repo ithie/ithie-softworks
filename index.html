@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="xmas">
   <head>
     <meta charset="utf-8" />
     <meta
@@ -56,6 +56,7 @@
         --ps-1: 10px;
         --ps-2: 12px;
         --ps-3: 14px;
+        --tree: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 12' shape-rendering='crispEdges'%3E%3Cpath fill='%232f9e5b' d='M4 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1z'/%3E%3Cpath fill='%23eef3fb' d='M2 3h1v1h-1zM6 3h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM0 9h1v1h-1zM8 9h1v1h-1z'/%3E%3Cpath fill='%237a4a26' d='M4 10h1v1h-1zM4 11h1v1h-1z'/%3E%3C/svg%3E");
       }
 
       * {
@@ -539,22 +540,202 @@
       .made .heart {
         color: #ff6600;
       }
+
+      .logo-wrap {
+        position: relative;
+        display: inline-block;
+        line-height: 0;
+      }
+
+      .hat,
+      .greeting,
+      .snow {
+        display: none;
+      }
+
+      .xmas .hat {
+        display: block;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      .xmas .greeting {
+        display: block;
+        margin: 0;
+        font-size: var(--ps-1);
+        line-height: 2.2;
+        letter-spacing: 2px;
+        color: #ff5a6a;
+      }
+
+      .xmas .snow {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+
+      .xmas main,
+      .xmas footer {
+        position: relative;
+        z-index: 1;
+      }
+
+      .flake {
+        position: absolute;
+        top: -12px;
+        width: var(--s);
+        height: var(--s);
+        background: #e9f1ff;
+        opacity: var(--o);
+        animation: fall var(--t) linear var(--d) infinite;
+      }
+
+      @keyframes fall {
+        to {
+          transform: translate(var(--x), 105vh);
+        }
+      }
+
+      .xmas .top {
+        background: #e8eff9;
+      }
+
+      .xmas .top::before {
+        display: none;
+      }
+
+      .xmas .front::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 8px;
+        z-index: 2;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23eef3fb' d='M0 0h24v3H0zM2 3h2v2H2zM8 3h3v4H8zM15 3h2v2h-2zM20 3h2v3h-2z'/%3E%3C/svg%3E")
+          0 0 / 24px 8px repeat-x;
+      }
+
+      .forest {
+        display: none;
+      }
+
+      .xmas .forest {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: var(--w);
+        height: 0;
+        transform-style: preserve-3d;
+      }
+
+      .tree {
+        position: absolute;
+        bottom: 0;
+        background: var(--tree) center bottom / 100% 100% no-repeat;
+      }
+
+      .tree.t1 {
+        left: 6%;
+        width: 27px;
+        height: 36px;
+        transform: translateZ(-8px);
+      }
+
+      .tree.t2 {
+        --tree: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 12' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffcf40' d='M4 0h1v1h-1z'/%3E%3Cpath fill='%232f9e5b' d='M4 1h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1z'/%3E%3Cpath fill='%23eef3fb' d='M2 3h1v1h-1zM6 3h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM0 9h1v1h-1zM8 9h1v1h-1z'/%3E%3Cpath fill='%237a4a26' d='M4 10h1v1h-1zM4 11h1v1h-1z'/%3E%3C/svg%3E");
+        left: 30%;
+        width: 45px;
+        height: 60px;
+        transform: translateZ(-14px);
+      }
+
+      .tree.t3 {
+        left: 58%;
+        width: 30px;
+        height: 40px;
+        transform: translateZ(10px);
+      }
+
+      .tree.t4 {
+        left: 76%;
+        width: 36px;
+        height: 48px;
+        transform: translateZ(-4px);
+      }
+
+      .xmas .slot {
+        padding-top: 64px;
+      }
+
+      .xmas .list li {
+        position: relative;
+      }
+
+      .xmas .list li::before {
+        content: "";
+        position: absolute;
+        top: -3px;
+        left: -1px;
+        right: -1px;
+        height: 12px;
+        border-radius: 12px 12px 0 0;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23eef3fb' d='M0 0h24v3H0zM2 3h2v2H2zM8 3h3v4H8zM15 3h2v2h-2zM20 3h2v3h-2z'/%3E%3C/svg%3E")
+          0 0 / 36px 12px repeat-x;
+        pointer-events: none;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .xmas .snow {
+          display: none;
+        }
+      }
     </style>
   </head>
   <body>
+    <div class="snow" aria-hidden="true"></div>
     <main>
       <header>
-        <img
-          class="logo"
-          src="assets/logo.svg"
-          width="180"
-          height="180"
-          alt=""
-        />
+        <span class="logo-wrap">
+          <img
+            class="logo"
+            src="assets/logo.svg"
+            width="180"
+            height="180"
+            alt=""
+          />
+          <svg
+            class="hat"
+            viewBox="0 0 21 21"
+            shape-rendering="crispEdges"
+            aria-hidden="true"
+          >
+            <rect x="11" y="0" width="3" height="1" fill="#d8283c" />
+            <rect x="10" y="1" width="3" height="1" fill="#d8283c" />
+            <rect x="13" y="1" width="1" height="1" fill="#a51d2e" />
+            <rect x="14" y="1" width="2" height="1" fill="#d8283c" />
+            <rect x="9" y="2" width="4" height="1" fill="#d8283c" />
+            <rect x="13" y="2" width="1" height="1" fill="#a51d2e" />
+            <rect x="14" y="2" width="1" height="1" fill="#d8283c" />
+            <rect x="15" y="2" width="2" height="1" fill="#f4f6ff" />
+            <rect x="8" y="3" width="5" height="1" fill="#d8283c" />
+            <rect x="13" y="3" width="1" height="1" fill="#a51d2e" />
+            <rect x="15" y="3" width="2" height="1" fill="#f4f6ff" />
+            <rect x="7" y="4" width="7" height="1" fill="#f4f6ff" />
+            <rect x="7" y="5" width="7" height="1" fill="#f4f6ff" />
+          </svg>
+        </span>
         <h1>i.thie softworks</h1>
         <p class="tagline">
           Indie games in pixel-retro style.<br />No ads · No tracking
         </p>
+        <p class="greeting">MERRY CHRISTMAS<br />&amp; A HAPPY NEW YEAR</p>
       </header>
 
       <section aria-labelledby="games-title">
@@ -581,6 +762,12 @@
                 <span class="face side"><span>SAR: CALLSIGN WOLF</span></span>
                 <span class="face side right"><span>SAR: CALLSIGN WOLF</span></span>
                 <span class="face top"></span>
+                <span class="forest" aria-hidden="true">
+                  <span class="tree t1"></span>
+                  <span class="tree t2"></span>
+                  <span class="tree t3"></span>
+                  <span class="tree t4"></span>
+                </span>
                 <span class="face back">
                   <span class="band">SAR: CALLSIGN WOLF</span>
                   <span class="shots land">
@@ -647,6 +834,12 @@
                 <span class="face side"><span>POPULATE THE STARS</span></span>
                 <span class="face side right"><span>POPULATE THE STARS</span></span>
                 <span class="face top"></span>
+                <span class="forest" aria-hidden="true">
+                  <span class="tree t1"></span>
+                  <span class="tree t2"></span>
+                  <span class="tree t3"></span>
+                  <span class="tree t4"></span>
+                </span>
                 <span class="face back">
                   <span class="band">POPULATE THE STARS</span>
                   <span class="shots port">
@@ -700,6 +893,20 @@
       <section aria-labelledby="news-title">
         <h2 id="news-title">NEWS</h2>
         <ul class="list">
+          <li>
+            <time datetime="2026-12-07">07 DEC 2026</time>
+            <p>
+              First teaser for Populate the Stars 1.2.0: habitats are coming,
+              and several models get a refresh.
+              <a
+                href="https://www.youtube.com/watch?v=LM9mgaoZRaA"
+                target="_blank"
+                rel="noopener"
+                aria-label="Watch the teaser on YouTube (opens in a new tab)"
+                >Watch the teaser</a
+              >
+            </p>
+          </li>
           <li>
             <time datetime="2026-11-25">25 NOV 2026</time>
             <p>
@@ -777,5 +984,26 @@
         JAVASCRIPT
       </div>
     </footer>
+    <script>
+      const snow = document.querySelector(".snow");
+      if (
+        snow &&
+        document.documentElement.classList.contains("xmas") &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches
+      ) {
+        for (let i = 0; i < 48; i++) {
+          const flake = document.createElement("span");
+          const t = 9 + Math.random() * 12;
+          flake.className = "flake";
+          flake.style.left = Math.random() * 100 + "%";
+          flake.style.setProperty("--s", 2 + Math.floor(Math.random() * 3) + "px");
+          flake.style.setProperty("--o", (0.35 + Math.random() * 0.5).toFixed(2));
+          flake.style.setProperty("--t", t.toFixed(1) + "s");
+          flake.style.setProperty("--d", (-Math.random() * t).toFixed(1) + "s");
+          flake.style.setProperty("--x", Math.round(Math.random() * 80 - 40) + "px");
+          snow.appendChild(flake);
+        }
+      }
+    </script>
   </body>
 </html>
