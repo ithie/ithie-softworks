@@ -487,6 +487,18 @@
         color: var(--pop);
       }
 
+      .stores {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px 24px;
+        margin-top: auto;
+      }
+
+      .stores .store {
+        margin-top: 0;
+      }
+
       .list {
         display: grid;
         gap: 12px;
@@ -889,14 +901,24 @@
               Colonize the solar system and the stars beyond. Real orbits,
               exponential growth. iPhone, iPad &amp; Mac.
             </p>
-            <a
-              class="store"
-              href="https://apps.apple.com/app/populate-the-stars/id6826905148"
-              target="_blank"
-              rel="noopener"
-              aria-label="App Store: Populate the Stars (opens in a new tab)"
-              >APP STORE</a
-            >
+            <div class="stores">
+              <a
+                class="store"
+                href="https://apps.apple.com/app/populate-the-stars/id6826905148"
+                target="_blank"
+                rel="noopener"
+                aria-label="App Store: Populate the Stars (opens in a new tab)"
+                >APP STORE</a
+              >
+              <a
+                class="store"
+                href="https://www.populate-the-stars.com/play/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Play in browser: Populate the Stars (opens in a new tab)"
+                >PLAY IN BROWSER</a
+              >
+            </div>
           </div>
         </div>
       </section>
