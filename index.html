@@ -497,6 +497,15 @@
 
       .stores .store {
         margin-top: 0;
+        line-height: 1.4;
+      }
+
+      @media (min-width: 560px) {
+        .stores {
+          align-content: center;
+          min-height: calc(2.8em + 14px);
+          font-size: var(--ps-1);
+        }
       }
 
       .list {
@@ -827,14 +836,16 @@
               Isometric helicopter search-and-rescue: physics-based flight,
               winch rescues, dynamic weather. iPhone, iPad &amp; Mac.
             </p>
-            <a
-              class="store"
-              href="https://apps.apple.com/us/app/sar-callsign-wolf/id6769071734"
-              target="_blank"
-              rel="noopener"
-              aria-label="App Store: SAR: Callsign WOLF (opens in a new tab)"
-              >APP STORE</a
-            >
+            <div class="stores">
+              <a
+                class="store"
+                href="https://apps.apple.com/us/app/sar-callsign-wolf/id6769071734"
+                target="_blank"
+                rel="noopener"
+                aria-label="App Store: SAR: Callsign WOLF (opens in a new tab)"
+                >APP STORE</a
+              >
+            </div>
           </div>
 
           <div class="slot">
